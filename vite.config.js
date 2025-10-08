@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: 'https://Nico2530.github.io/tps'
+  base: '/tps/',
 })
